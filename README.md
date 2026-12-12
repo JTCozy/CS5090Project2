@@ -24,8 +24,8 @@ Project2(folder)
 
 2. Download dataset used from: https://github.com/facebookresearch/CRAG/blob/main/docs/dataset.md
    2a. click on Task #1 under "Download CRAG Data"
-3. Run the model notebooks from start to finish
-4. run the evaluation model notebook
+3. Run the model notebooks in Google Colab with L4 GPU from start to finish
+4. run the evaluation model notebook in Google Colab(preferebly gpu)
 5. bring the evaluations CVSs to a sheets environment or somewhere you can edit them
 6. Adjust scores that have no value in accordance with to the template.py in prompt folder
 7. tally up values(used AI to not have to parse score column)
